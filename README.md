@@ -1,4 +1,3 @@
-[golden-time-escape.html](https://github.com/user-attachments/files/36012103/golden-time-escape.html)
 <title>골든타임 탈출</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap">
